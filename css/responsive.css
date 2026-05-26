@@ -1,0 +1,37 @@
+/* ===== RESPONSIVE ===== */
+@media (max-width: 1100px) {
+  #hero { grid-template-columns: 1fr; }
+  .hero-right { display: none; }
+  #hero::after { display: none; }
+  .col-grid { grid-template-columns: 1fr 1fr; }
+  .prod-grid { grid-template-columns: 1fr 1fr; }
+  #about { grid-template-columns: 1fr; }
+  .about-img { min-height: 300px; }
+  .footer-top { grid-template-columns: 1fr 1fr; gap: 40px; }
+  .lookbook-strip { grid-template-columns: repeat(3, 1fr); }
+  .lookbook-item:nth-child(4),
+  .lookbook-item:nth-child(5) { display: none; }
+}
+
+@media (max-width: 768px) {
+  nav { padding: 0 24px; }
+  .nav-links { display: none; }
+  section { padding: 80px 24px; }
+  #stats { grid-template-columns: 1fr 1fr; padding: 40px 24px; }
+  .col-grid { grid-template-columns: 1fr; }
+  .prod-grid { grid-template-columns: 1fr 1fr; }
+  .about-content { padding: 60px 24px; }
+  #lookbook { padding: 60px 24px; }
+  .lookbook-strip { grid-template-columns: 1fr 1fr; }
+  .lookbook-item:nth-child(3) { height: 280px; margin-top: 0; }
+  #newsletter { padding: 70px 24px; }
+  footer { padding: 60px 24px 32px; }
+  .footer-top { grid-template-columns: 1fr; gap: 36px; }
+  .footer-bottom { flex-direction: column; gap: 20px; text-align: center; }
+}
+
+@media (max-width: 480px) {
+  .prod-grid { grid-template-columns: 1fr; }
+  .hero-ctas { flex-direction: column; }
+  .btn-primary, .btn-ghost { text-align: center; }
+}
